@@ -1,0 +1,7 @@
+.venv/
+build/
+.beet_cache/
+generated/
+__pycache__/
+*.py[cod]
+.python-version.local
