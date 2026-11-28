@@ -24,4 +24,5 @@ require:
   - bolt
 
 pipeline:
+  - plugins.include_conventions
   - mecha
